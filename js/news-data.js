@@ -194,6 +194,52 @@ var FIGA_NEWS = [
     ]
   },
   {
+    id: "torna-incubo-poeta-orgoglio-so-aston-laughtale-cina-vicina",
+    tipo: "articolo",
+    categoria: "Edizione del Mandarino",
+    titolo: "Torna l'incubo Poeta! Orgoglio S.O, Aston e LaughTale. La Cina è vicina.",
+    occhiello: "La Gazzetta del Maine — Anno XVIII, N. 009",
+    data: "20/11/2026",
+    autore: "S.D.F.",
+    estratto: "La River Plaza del Poeta-Vate domina con il poker di Krstovic e Mora, mentre S.O. Tagliapietre e Aston Pirla rispondono presente con due convincenti 78,5. Crolla invece la Dnipork di Sir Daniel, fermata dagli infortuni e da un deludente 66 punti, mentre la LaughTale prova timidamente a risvegliarsi.",
+    evidenza: false,
+    pdf: "docs/La Gazzetta del Maine - ANNO XVIII - N. 009.pdf",
+    contenuto: [
+      "Si chiude una giornata che tende a ripristinare gli equilibri di campo e fa riemergere i vecchi timori mai realmente sopiti. La squadra del Poeta maledetto, partito in sordina, fa la voce grossa e manda un avviso ai naviganti forte e chiaro: il trono 2025/2026 non verrà ceduto così alla leggera. Una (ennesima) prestazione degna del miglior Maurazio con quattro gol ed un assist messi a referto ed un Krstovic che si candida al ruolo di capocannoniere del torneo. Brilla anche il giovane talento di Rodrigo Mora (MW di giornata) che si porta al terzo gol consecutivo e regala al benzinaio di Partanna-Mondello 30,5 punti in sole 3 giornate.",
+      "Prestazione «pulita» quella del S.O. Tagliapietre che, nonostante 2 soli gol messi a referto, consegna un eccellente 78,5 dimostrando la solidità globale e l'alta media voto della sua squadra: la redazione pone evidenza sui 3 punti di modificatore di giornata (7,5 nelle ultime 3 giornate). Il Poliziotto distillatore non si fa distrarre dal Santo Natale alle porte e dagli innumerevoli ordini di amari e consegna alle cronache un 78,5 tondo. Stavolta sono Bremer e Frattesi a guidare le sorti del Poliziotto che osservano la prova opaca del capocannoniere del torneo Varela con non poche preoccupazioni.",
+      "ATTENZIONE SPOILER – La LaughTale prova a «risvegliare» il proprio frutto del diavolo modello zoan e con tre gol prova a risollevare le sorti di una stagione partita in salita: Theate, Pulisic e il Gigante di Brema cantano insieme la dolce melodia de «il liquore di Binks» ma intanto lo stadio trema. Si riscontra una anomalia nella sede presidenziale: il modificatore di difesa ha iniziato a funzionare. Il presidente pur tentandoci ogni anno non è mai realmente riuscito a creare una difesa impenetrabile ma quest'anno sembra che l'incantesimo si sia finalmente spezzato: 3 punti questa giornata e addirittura 9 nelle ultime 3! Che si voglia nuovamente riscrivere la storia?",
+      "Non va oltre il compitino la squadra del clown più temuto di Derry che sembra evidenziare la dipendenza dal colosso greco Douvikas che lo tradisce con un 4,5 forse ingeneroso. Nota lieta la scelta azzeccata dell'esperto Hermoso che si consacra, alla nona giornata, come un assoluto top di reparto. La temibile armata BrancaFabiozzi registra qualche scricchiolio in queste prime fasi della competizione: Kean non riesce a scalzare Douvikas, Davis non sembra più quello dello scorso anno e Kolo Muani (nonostante l'assist) assomiglia sempre di più ad una versione sbiadita di quel Marcelo Danubio Zalayeta di Lippiana memoria. Non è ancora lecito parlare di crisi ma il temibile Fabiozzo delle nevi è obbligato a trovare la quadra in queste giornate.",
+      "La Cina è vicina! Si ferma al palo la forte Dnipork complici gli innumerevoli infortuni (Lautaro e Raimondo su tutti) ed un soggiorno in Cina forse troppo lungo. Non si cercano alibi in casa dell'ericino Sir Daniel ma 66 è un punteggio che deve far riflettere. Alzare il livello di attenzione se l'obiettivo vuole essere quello del podio diventa un obbligo.",
+      "Terminata la sosta per le nazionali si riprenderà ad un ritmo quasi implacabile e sarà proprio adesso che inizieremo ad intravedere chi avrà la stoffa per portare a casa il titolo 2026/2027. Le scelte di settembre ed i correttivi di ottobre daranno i loro frutti?",
+      "<em>S.D.F.</em>"
+    ]
+  },
+  {
+    id: "grandine-gol-figa-river-plaza-re-malen-impazzire-crolla-dnipork",
+    tipo: "articolo",
+    categoria: "Edizione straordinaria",
+    titolo: "Grandine di gol in FIGA! La River Plaza è Re, Malen da impazzire, crolla la Dnipork!",
+    occhiello: "La Gazzetta del Maine — Anno XVIII, N. 010",
+    data: "27/11/2026",
+    autore: "G.M.A.",
+    estratto: "La River Plaza del Poeta-Vate firma un 94 da record e vola in vetta da sola, inseguita da vicino dal 93,5 degli Aston Pirla trascinati dalla quadrupletta di Malen. Crolla invece la Dnipork di Sir Daniel, che abdica al trono e scivola al quarto posto dopo nove giornate da capolista.",
+    evidenza: false,
+    pdf: "docs/La Gazzetta del Maine - ANNO XVIII - N. 010.pdf",
+    contenuto: [
+      "La decima giornata di FIGA entra nella storia come la «Settimana Santa» in onore del tanto atteso compleanno dell'illustrissimo Presidente di Lega, ed il campo risponde con una grandinata di gol, colpi di scena e verdetti di coppa. C'è chi fa festa, chi vola e chi si ritrova improvvisamente con la testa tra le nuvole.",
+      "La River Plaza del Poeta-Vate firma un capolavoro da 94 punti che vale il sorpasso e la vetta solitaria della Serie A-no: a spingere la corazzata biancorossa sono la tripletta del «pulcino» Pio Esposito, la doppietta di Tijjani Noslin e il sigillo di «Lele» Mora. Ma guai a distrarsi, perché dietro il ritmo è infernale.",
+      "Gli Aston Pirla del Poliziotto di quartiere piazzano un 93,5 da stropicciarsi gli occhi che li sbalza dal quinto al secondo posto in classifica. Il copione porta la firma di Donyell Malen, autore di una quadrupletta mostruosa che gli vale il MW di giornata, ben scortato dalla doppietta di Gustavo Varela e dal gol al bacio di un ritrovato Davide Frattesi.",
+      "Spettacolo puro anche per la S.O. Tagliapietre di Numero Uno: 90,5 punti costruiti su una pioggia di ben 7 assist, con tre quarti della difesa a bonus (1 assist per Federico Dimarco, 2 per «Fernando» Couto, addirittura 3 per Wesley), più i gol dell'ormai non più sorpresa «Alpha» Cissè e della ormai certezza Scott McTominay. Un bottino da applausi che però non basta per scalare il sesto gradino della scala FIGA.",
+      "Tra i comuni mortali sorride e blinda il terzo gradino del podio lo Shakhtar dD, che per il compleanno del Presidente mette insieme un 81,5 di tutto rispetto, finemente impreziosito dall'ennesimo centro del difensore goleador Jacobo Ramòn e dal ritorno al gol di Gonzalo Ramos. Bene anche l'armata del Temibile Fabiozzo delle nevi, a quota 80 tondi grazie alla doppietta di Milutin Osmanjic (pare abbia cambiato nome!?!?) e alla firma di un Kolo Muani sempre più pimpante.",
+      "Passano quasi in sordina la Derry del Maine e la LaughTale, autori di due prove dignitose, ma oscurate dai fuochi d'artificio delle altre. Il tonfo più rumoroso è quello della forte Dnipork di Sir Daniel: ancora stordita dal fuso orario cinese, la capolista delle prime nove giornate abdica al trono e scivola al quarto posto.",
+      "Le emozioni sono già tantissime, ma non finisce qui! La decima giornata accende i riflettori anche sulle coppe: in Apertura luci puntate su S.O. Tagliapietre – Aston Pirla, finita 7-8 per la squadra del Poliziotto in una sfida al cardiopalma che proietta gli Aston al secondo posto in classifica. Colpo esterno della Laennister che asfalta per 2-4 la Derry Maine, mentre vincono in casa i rosaglassati dello Shakhtar dD (4-1 sulla Dnipork) e i maledetti della River Plaza (8-1 sulla LaughTale).",
+      "Lo Shakhtar resta padrone del torneo con 18 punti su 21 disponibili, mentre chiude la classifica la LaughTale con un bottino di soli 5 punti. Nel gruppo A di Coppa dei CampiAni passano Shakhtar dD (4-1 sulla LaughTale) e River Plaza (8-1 sulla Dnipork), mentre nel gruppo B festeggiano Laennister (4-2 sulla Derry) e Aston.",
+      "Per la S.O. Tagliapietre è una maledizione: ancora 8-7 contro la squadra del Poliziotto, un copione identico che sa di doppia beffa. Nella primissima storica edizione dei «Giochi Solenni della Sacra Ricorrenza del XVII Novembre» trionfano Aston Pirla e River Plaza, strappando il pass per la tanto bramata cena a casa del Presidente.",
+      "Insomma, in FIGA la noia non ha cittadinanza, né dimora: tra gol a raffica, sorpassi al fotofinish, piagnistei e cene nostrane, il meglio deve ancora venire.",
+      "<em>G.M.A.</em>"
+    ]
+  },
+  {
     id: "asta-iniziale-data",
     tipo: "news",
     categoria: "Ultim'ora",
